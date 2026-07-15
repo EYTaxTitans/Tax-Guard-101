@@ -1,2 +1,4 @@
 # Tax-Guard-101
 Tax-Guard is an AI-driven reconciliation platform that automates cross-tax reconciliations across customs declarations, VAT returns, and corporate tax records for GCC countries, while providing advanced analytics and tax audit ready documentation for clients.
+The solution combines a cross-tax reconciliation engine, customs and import intelligence dashboard and an automated report generation layer to proactively identify discrepancies, high-risk transactions, HS code inconsistencies, missed Free trade agreement (FTA)/Comprehensive Economic Partnership agreement (CEPA) benefits and potential tax audit risks. 
+In addition to significantly reducing manual effort and improving compliance, Tax GUARD creates client value by identifying tax and customs duty savings, recovery opportunities and supply chain optimization intiatives for companies. 
